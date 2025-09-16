@@ -22,7 +22,7 @@ router.get("/referrals/:username", async (req, res) => {
       if (!children.length) break;
 
       const nextLevelIds = [];
-      for (const c of children) {
+     for (const c of children) {
         const parentId = c.referrer.toString();
         childrenMap[parentId] = childrenMap[parentId] || [];
         childrenMap[parentId].push(c);
