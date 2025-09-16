@@ -22,7 +22,7 @@ app.use((err, req, res, next) => {
 //const PORT = process.env.PORT || 3000;
 // MongoDB connection (clean version)
 mongoose.connect(process.env.MONGO_URI)
-  .then(() => console.log("✅ Connected to MongoDB Atlas"))
+  .then(() => console.log("Connected to MongoDB Atlas"))
   .catch((err) => console.error("❌ MongoDB connection error:", err));
 
 const port = process.env.PORT || 5000;
